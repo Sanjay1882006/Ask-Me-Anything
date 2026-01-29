@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Content Generator | Powered by Gemini</title>
+    <meta
+      name="description"
+      content="A premium AI-powered tool for questions, summaries, ideas, and definitions."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css?v=2" />
+  </head>
+  <body>
+    <div class="app-container">
+      <!-- Sidebar Navigation -->
+      <nav class="sidebar">
+        <div class="logo-container">
+          <div class="logo-icon">✨</div>
+          <h1>GenAI<span class="highlight">Studio</span></h1>
+        </div>
+
+        <ul class="nav-links">
+          <li class="nav-item active" data-tab="ama">
+            <span class="icon">💬</span>
+            Ask Me Anything
+          </li>
+          <li class="nav-item" data-tab="summarizer">
+            <span class="icon">📝</span>
+            Quick Summarizer
+          </li>
+          <li class="nav-item" data-tab="ideas">
+            <span class="icon">💡</span>
+            Idea Spark
+          </li>
+          <li class="nav-item" data-tab="definitions">
+            <span class="icon">📖</span>
+            Definition Finder
+          </li>
+        </ul>
+
+        <div class="user-profile">
+          <div class="avatar">👤</div>
+          <div class="user-info">
+            <p class="name">Guest User</p>
+            <p class="status">Online</p>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Main Content Area -->
+      <main class="main-content">
+        <!-- Header -->
+        <header class="top-bar">
+          <h2 id="page-title">Ask Me Anything</h2>
+          <div class="theme-toggle">
+            <button id="theme-btn" aria-label="Toggle Theme">🌙</button>
+          </div>
+        </header>
+
+        <!-- Features Container -->
+        <div class="content-wrapper">
+          <!-- Ask Me Anything Section -->
+          <section id="ama" class="feature-section active">
+            <div class="card glass-card">
+              <div class="card-header">
+                <h3>Ask anything, get instant answers.</h3>
+                <p>Powered by Google's Gemini AI</p>
+              </div>
+              <div class="chat-interface">
+                <div class="response-area" id="ama-response">
+                  <div class="placeholder-text">
+                    <p>Ready to explore? Type your question below.</p>
+                  </div>
+                </div>
+                <div class="input-area">
+                  <input
+                    type="text"
+                    id="ama-input"
+                    placeholder="What's on your mind?"
+                  />
+                  <button id="ama-btn" class="action-btn">
+                    <span class="btn-text">Send</span>
+                    <span class="btn-icon">➤</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Quick Summarizer Section -->
+          <section id="summarizer" class="feature-section">
+            <div class="card glass-card">
+              <div class="card-header">
+                <h3>Summarize long texts in seconds.</h3>
+                <p>Paste your content and get the key points.</p>
+              </div>
+              <div class="tool-interface">
+                <textarea
+                  id="summarizer-input"
+                  placeholder="Paste your text here..."
+                ></textarea>
+                <button id="summarizer-btn" class="action-btn full-width">
+                  Summarize
+                </button>
+                <div class="result-box hidden" id="summarizer-result">
+                  <h4>Summary:</h4>
+                  <p id="summarizer-output"></p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Idea Spark Section -->
+          <section id="ideas" class="feature-section">
+            <div class="card glass-card">
+              <div class="card-header">
+                <h3>Spark your creativity.</h3>
+                <p>Get unique ideas for stories, blogs, or projects.</p>
+              </div>
+              <div class="tool-interface">
+                <div class="input-group">
+                  <input
+                    type="text"
+                    id="ideas-input"
+                    placeholder="e.g., Blog post about travel"
+                  />
+                  <button id="ideas-btn" class="action-btn">Generate</button>
+                </div>
+                <div class="ideas-grid hidden" id="ideas-output">
+                  <!-- Ideas will be injected here -->
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Definition Finder Section -->
+          <section id="definitions" class="feature-section">
+            <div class="card glass-card">
+              <div class="card-header">
+                <h3>Expand your vocabulary.</h3>
+                <p>Get clear definitions and context.</p>
+              </div>
+              <div class="search-centered">
+                <input
+                  type="text"
+                  id="definitions-input"
+                  placeholder="Enter a word..."
+                />
+                <button id="definitions-btn" class="action-btn">Define</button>
+              </div>
+              <div class="definition-card hidden" id="definitions-output">
+                <!-- Definition content -->
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <!-- Script -->
+    <script type="module" src="script.js?v=6"></script>
+  </body>
+</html>
